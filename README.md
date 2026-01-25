@@ -12,17 +12,6 @@
 - **3D & CAD Tools:** Autodesk Alias, Siemens NX, Rhino-Grasshopper, Blender  
 - **Game Engines:** Unreal Engine, Unity  
 
-## 🛠 **Featured Projects**
-📌 **[OCR-Enhanced CAD Data Extraction and Processing](https://github.com/Roshan-RB/ATA-David)**  <br>Developed an algorithm using Computer Vision techniques to extract engineering data from 2D CAD drawings.  <br>Published paper: Enhancing Cognitive Efficiency in CAD-Based Cost Estimation for Sheet Metal Components Using OCR and Human-Centric Interfaces: A Step Toward Industry 5.0
-
-📌 **[ML Deployment: FastAPI + Streamlit](https://github.com/Roshan-RB/TOY-DT-Project)**  
-Deploying ML models using FastAPI and Streamlit on Render & Streamlit Cloud  
-
-📌 **[2D to 3D Depth Estimation](https://github.com/Roshan-RB/Generate-3D-Mesh-from-2D-Image-using-Depth_Estimation)**  
-Converting 2D images to 3D point clouds using PyTorch  
-
-📌 **[Unity VR Neurosurgeon Training](https://github.com/Roshan-RB/Project_X3)**  
-Developed a VR training simulation for neurosurgeons  
 
 ## 📊 **GitHub Stats**
 ![Roshan's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Roshan-RB&show_icons=true&theme=radical)  
