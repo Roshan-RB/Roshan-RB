@@ -19,6 +19,7 @@
 
 ## 🔗 **Let's Connect**
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat&logo=linkedin)](https://linkedin.com/in/roshanbhaskar)  
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-0A66C2?style=flat&logo=google-chrome&logoColor=white)](https://roshan-rb.github.io/-Portfolio/)  
 [![GitHub](https://img.shields.io/badge/GitHub-Profile-lightgrey?style=flat&logo=github)](https://github.com/Roshan-RB)  
 
 
