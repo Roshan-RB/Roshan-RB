@@ -1,8 +1,7 @@
 # Hi, I'm Roshan 👋  
 🚀 **Digital Engineering | AI & Computer Vision | CAD/CAS Automation**  
 🎯 Passionate about **Generative AI, and Computer Vision**  
-
-📍 Based in **Magdeburg, Germany**  
+ 
 🎓 **M.Sc. Digital Engineering** at Otto-von-Guericke University  
 
 ## 🔧 **Technical Skills**
